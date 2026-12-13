@@ -1,7 +1,7 @@
 # Rapor
 
-**Ad Soyad:**
-**Numara:**
+**Ad Soyad: Ege KARADUMAN**
+**Numara: 793**
 
 ## 1. UML Sınıf Diyagramı
 
@@ -29,22 +29,23 @@
 ## 5. Soruların Cevapları
 
 **1. Bir ürün ile sepet arasında nasıl bir ilişki olmalıdır?**
-
+Urun sepetin icinde olmali
 
 **2. Sepet neden doğrudan kullanıcı sınıfının içerisinde tutulmak zorunda değildir?**
-
+Kullanici olarak giris yapilmadanda sepete irin ekleyebiliriz toplam tutari gormek cin bu yuzden ayri olmasi daha cazip gelmektedir
 
 **3. Sipariş oluşturulduğunda hangi bilgiler saklanmalıdır?**
+Sepette olanlar kulanici bilgileri ve urun bilgileri
 
 
 **4. Stok kontrolü hangi bileşenin sorumluluğunda olmalıdır?**
-
+Urunler belki
 
 **5. Ödeme işlemleri neden ayrı bir sınıfta tasarlanabilir?**
-
+Odeme farkkli bir islem oldugu icin
 
 **6. Bir ürünün fiyatı değiştiğinde geçmiş siparişlerin fiyatı etkilenmeli midir?**
-
+Hayir
 
 ## 6. Ek Görev (Opsiyonel): İndirim Kuponu
 <!-- Hangi sınıfları değiştirirdiniz / eklerdiniz? Neden? -->
