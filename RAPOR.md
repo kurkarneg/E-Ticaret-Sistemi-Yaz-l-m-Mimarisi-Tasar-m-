@@ -10,16 +10,25 @@
 ## 2. Sınıflar, Özellikleri ve Metotları
 <!-- Her sınıf için bir bölüm açın. Gerekirse sınıf ekleyin. -->
 
-### Sınıf Adı:
+### Sınıf Adı:(kullanici),(siparis),(esya),(kart)
 
 **Özellikler:**
 -
+kullanici: adres,telno,isim,soyisim,sifre,kullaniciadi
+esya:esyano,esyaad,esyafiyat,stok
+siparis:kartid,tutar,stokvarliigi
+kart:kartid,kartparola
 
 **Metotlar:**
 -
+kullanici:kayitislemleri
+esya:stokdurumu
+kart:parolagecerlilik,bakiye
+siparis:tutar,bakiyedurumu,odemeislemi
 
 ## 3. Sınıflar Arası İlişkiler
 <!-- Hangi sınıf hangisiyle, nasıl bir ilişki içinde? Neden? -->
+kart sinifi siparis sinifi ile icice sayilir ikisinde de kartid kulalaniliyor. esya sinifi tabiki de siparis sinifiyala ilisikili cunku siparis esyalarin toplamindan olusuyor.
 
 
 ## 4. Akış Diyagramı (Ürün seçiminden sipariş oluşturmaya)
@@ -48,5 +57,5 @@ Odeme farkkli bir islem oldugu icin
 Hayir
 
 ## 6. Ek Görev (Opsiyonel): İndirim Kuponu
-<!-- Hangi sınıfları değiştirirdiniz / eklerdiniz? Neden? -->
+yapmadim uykum vardi.
 
